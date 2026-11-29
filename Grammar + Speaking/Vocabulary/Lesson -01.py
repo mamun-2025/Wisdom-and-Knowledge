@@ -355,3 +355,44 @@ Cook a meal = খাবার তৈরি করা।
 Home-cooked food = বাড়িতে রান্না করা খাবার।
 
 """
+
+# Word 09: Study = 
+# English Definition: To spend time learning about a subject by reading, practicing, or researching.
+"""
+V1 = Study = পড়াশোনা করা
+V2 = Studied = পড়াশোনা করেছিল
+V3 = Studied = পড়াশোনা করেছে
+V4 = Studying = পড়াশোনা করছে
+V5 = Studies = পড়াশোনা করে
+
+1. Parts of Speech:
+Noun = Study = পড়াশোনা / অধ্যয়ন
+Noun = Student = শিক্ষার্থী
+Noun = Studying = অধ্যয়ন
+Adjective = Studious = অধ্যয়নশীল
+Adverb = Studiously = মনোযোগসহকারে অধ্যয়ন করে
+
+2. Sentences:
+1. I study English everyday.
+2. She studied mathematics yesterday.
+3. I'm studying python now.
+4. She studies for 10 hours eveyday.
+5. He is a very studious student.
+6. I want to study computer science.
+
+3. Synonyms:
+Learn = শেখা
+Research = গবেষণা করা।
+Examine = পরীক্ষা করে দেখা
+
+4. Antonyms:
+Neglect = অবহেলা করা
+Ignore = উপেক্ষা করা।
+
+5. Collocations:
+Study English = ইংরেজি পড়া।
+Study regularly = নিয়মিত পড়াশোনা করা।
+Study a subject = কোনো বিষয় অধ্যয়ন করা।
+Study for an exam = পরীক্ষার জন্য পড়াশোনা করা।
+
+"""
