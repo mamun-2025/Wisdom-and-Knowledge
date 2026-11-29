@@ -316,5 +316,42 @@ Drink enough water = পর্যাপ্ত পানি পান করা�
 
 """
 
-# Word 08: Cook =
-# English Definiton: 
+# Word 08: Cook = রান্না করা; রাঁধুনি।
+# English Definiton: To prepare food by heating it.
+"""
+V1 = Cook = রান্না করা
+V2 = Cooked = 	রান্না করেছিল
+V3 = Cooked = রান্না করেছে
+V4 = Cooking = রান্না করছে
+V5 = Cooks = রান্না করে
+
+1. Parts of Speech:
+Noun = Cook = রাঁধুনি
+Noun = Cooking = রান্না
+Noun = Cooker = রান্নার যন্ত্র
+Adjective = Cooked = রান্না করা
+Adjective = Cookable = রান্না করা যায় এমন (কম প্রচলিত)
+
+2. Sentences:
+1. I cook rice everyday.
+2. My mother cooked fish yesterday.
+3. He's cooking dinner.
+4. I have cooked lunch.
+5. She cooks delicious food.
+6. I enjoy cooking at home.
+
+3. Synonyms: 
+Prepare = প্রস্তুত করা
+Make = তৈরি করা
+
+4. Antonyms:
+সরাসরি বিপরীত শব্দ নেই।
+
+5. Collocations:
+Cook rice = ভাত রান্না করা।
+Cook dinner = রাতের খাবার রান্না করা।
+Cook vegetables = সবজি রান্না করা।
+Cook a meal = খাবার তৈরি করা।
+Home-cooked food = বাড়িতে রান্না করা খাবার।
+
+"""
