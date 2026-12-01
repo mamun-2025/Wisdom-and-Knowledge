@@ -356,7 +356,7 @@ Home-cooked food = বাড়িতে রান্না করা খাবা�
 
 """
 
-# Word 09: Study = 
+# Word 09: Study = পড়াশোনা করা / অধ্যয়ন করা
 # English Definition: To spend time learning about a subject by reading, practicing, or researching.
 """
 V1 = Study = পড়াশোনা করা
@@ -394,5 +394,99 @@ Study English = ইংরেজি পড়া।
 Study regularly = নিয়মিত পড়াশোনা করা।
 Study a subject = কোনো বিষয় অধ্যয়ন করা।
 Study for an exam = পরীক্ষার জন্য পড়াশোনা করা।
+
+"""
+
+# Word 10: Work = কাজ করা; কাজ; চাকরি।
+# English Definition: To do an activity that requires effort,
+#                     especially to earn money or achieve something.
+"""
+V1 = Work = কাজ করা
+V2 = Worked = কাজ করেছিল
+V3 = Worked = কাজ করেছে
+V4 = Working = কাজ করছে
+V5 = Works = কাজ করে
+
+1. Parts of Speech:
+Noun = Work = কাজ
+Noun = Worker = কর্মী
+Noun/Ajective = Working = কাজ করা / কর্মরত
+Ajective = Workable = বাস্তবায়নযোগ্য
+Ajective = Work-related = কাজ-সম্পর্কিত
+Adverb = Workably = কার্যকরভাবে (বিরল)
+
+2. Sentences:
+1. I work from home this week.
+2. He worked hard yesterday.
+3. I'm working on a Django project.
+4. My father works in an office.
+5. This plan works well.
+6. Hard work leads to success. কঠোর পরিশ্রম সাফল্যের দিকে নিয়ে যায়।
+
+3. Synonyms: 
+Labor =  শ্রম করা
+Operate = পরিচালনা করা
+Function = কাজ করা
+
+4. Antonyms:
+Rest = বিশ্রাম নেওয়া
+Stop = থামা।
+
+5. Collocations:
+Work hard = কঠোর পরিশ্রম করা।
+Work from home = বাড়ি থেকে কাজ করা।
+Work full-time = পূর্ণকালীন কাজ করা।
+Work part-time = খণ্ডকালীন কাজ করা।
+Work on a project = কোনো প্রজেক্টে কাজ করা।
+Work experience = কাজের অভিজ্ঞতা।
+
+
+"""
+
+# Daily Life Collocations
+"""
+Wake up early = তাড়াতাড়ি ঘুম থেকে ওঠা
+Make the bed = বিছানা গুছানো
+Brush your teeth = দাঁত ব্রাশ করা
+Wash your face = মুখ ধোয়া
+Take a shower/ Have a shower = গোসল করা
+Get dressed = পোশাক পরা
+Take breakfast/ Have breakfast = সকালের নাশতা খাওয়া
+Go to work = কাজে যাওয়া
+Go to office/Go to shcool/Go to shopping/Go to market/Go to GYM/Go to mosque etc 
+Study hard = মনোযোগ দিয়ে পড়াশোনা করা
+Do homework = 	বাড়ির কাজ করা
+Take a break = বিরতি নেওয়া
+Have lunch = দুপুরের খাবার খাওয়া
+Cook dinner = রাতের খাবার রান্না করা
+Go to bed = বিছানায় যাওয়া
+Fall asleep =  ঘুমিয়ে পড়া
+
+Routine = 	দৈনন্দিন রুটিন
+Habit = অভ্যাস
+Schedule = সময়সূচি
+Activity = কার্যকলাপ
+Chore = ঘরের নিয়মিত কাজ
+Household = গৃহস্থালি-সম্পর্কিত
+Productive = উৎপাদনশীল
+Lazy = অলস
+Active = 	সক্রিয়
+Regularly = নিয়মিত
+Occasionally = মাঝেমধ্যে
+Usually = সাধারণত
+Frequently = ঘন ঘন
+Rarely = খুব কম
+Immediately = অবিলম্বে
+
+Speaking: My daily routine
+I usully wake up early in the morning.
+First, I get up at 6:30 AM and make my bed.
+Then I brush my teeth and wash my face properly.
+After that, I take a shower and get dressed.
+Meanwhile, I have breakfast at 7:00 AM.
+Then I study English and practice Python.
+I work on my Django Project everyday to improve my programming skills.
+In the evening, I take a short break and review what I learned.
+Finally, I have dinner and go to bed at 10:00 PM.
 
 """
