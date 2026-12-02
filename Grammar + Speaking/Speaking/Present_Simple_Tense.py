@@ -183,12 +183,64 @@ The seasons change throughout the year.
 The plants grow towards the sunlight.
 
 
-
-
-
 D. Permanent Situations — স্থায়ী পরিস্থিতি
+I live in Dhaka.
+I work in a software company.
+I study at a university.
+I work in a apartment as a security guard.
+I speak Bengali.
+She works in a bank.
+He works in a hospital.
+I work in a Django project.
+My father works in a company.
+My sister learns cooking.
+My brother studies at university.
+They own a small business.
+He lives in a village.
+She works in a school.
+They work in a factory.
+We work in a restaurant.
+
 
 E. Likes and Dislikes — পছন্দ ও অপছন্দ
+I like reading books.
+I like solving problems.
+I like listening to music.
+I like watching English videos.
+I like exercising every morning.
+I like spending time with my family.
+I like driking water every morning.
+I like eating Bangladeshi food.
+I like learning new things.
+I like speaking Engish everyday.
+I like writing emails professionally.
+I like playing football.
+I like hard working.
+I like teaching others.
+I like fixing code errors.
+I like using Django to develop web applications.
+I enjoy practicing programming.
+I enjoy learning english speaking.
+I enjoy learning new things everyday.
+I enjoy spending time with my friends.
+I enjoy spending time my weekends with my family.
+I enjoy travelling summer.
+I enjoy cooking delicious food.
+I enjoy helping poor people.
+I enjoy watching Educational videos.
+I enjoy spending time with my family.
+I enjoy listening to music.
+They enjoy playing football.
+I don't like watching horror movies.
+I don't like eating junk food.
+I don't like wasting money on unnecessary things.
+I prefer tea to coffee.
+I don't like wasting my time.
+She likes cooking.
+He loves travelling.
+I really like practicing programming.
+I love solving coding problems.
+I prefer spicy to sugar.
 
 """
 
