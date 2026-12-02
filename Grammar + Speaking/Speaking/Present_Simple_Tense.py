@@ -83,8 +83,88 @@ Correct: He doesn't work.
 # 2. When Do We Use Present Simple?
 """
 A. Daily Routine — দৈনন্দিন রুটিন
+I wake up at 6 a.m. everyday.
+I brush my teeth everyday.
+I wash my face every morning.
+I go to school everyday.
+I eat breakfast everyday.
+I take a shower everyday.
+I get ready for work everyday.
+I get dressed everyday.
+I have lunch everyday.
+I drink water regularly.
+I study English everyday.
+I practice speaking English everyday.
+I practice Python programming everyday.
+I solve leetcode problems everyday.
+I exercise every morning.
+I go to duty everyday.
+I watch Educational videos everyday.
+I read books everyday.
+I go to bed at 10 p.m. everyday.
+I sleep at 10:30 p.m. everyday.
+I use my phone everyday.
+I spend time reading books everyday.
+I start my day with a glass of water everyday.
+I usually wake up early in the morning.
+I take short breaks during study time.
+I take short breaks during work time.
+I review my code regularly to improve it.
+I review my notes regularly to remember them.
+I review my mistakes regularly to avoid them in future.
+I review my lessons regularly to understand them better.
+I review my lessons before exams to prepare well.
+I review my lessons before going to bed.
 
 B. Habits — অভ্যাস
+I read books regularly.
+I exercise regularly.
+I listen to music everyday.
+I watch movies regularly.
+I help my parents at home.
+I cook food everynight.
+I keep my room clean everyday.
+I learn something new everyday.
+I try to manage my time properly.
+I spend time with my family regularly.
+I practice speaking English everyday.
+I practice Python programming everyday.
+I solve problems regularly.
+I avoid unnecessary expenses to save money.
+I save money every month to achieve my goals.
+I improve my skills regularly to become better.
+I try to stay positive and motivated everyday.
+I spend time practicing coding everyday to improve my programming skills.
+I spend time reading books everyday to improve my knowledge.
+I exercise every morning to stay healthy and fit.
+I spend time with my friends regularly to maintain good relationships.
+I spend time with my family regularly to strengthen our bond.
+I spend time learning new things everyday to expand my knowledge.
+I help my parents at home regularly to support them.
+I speak English with prodib vai to improve my speaking skills.
+I speak English with my friends to practice speaking skills.
+I speak English regularly to improve my fluency and confidence.
+I speak English eveyday to develop my communication skills.
+"
+I speak English regularly to improve my communication skills and confidence. 
+Because practice makes perfect and I want to become fluent in English. 
+Without practice, I can't improve my English speaking skills. 
+So, I speak English regularly to become fluent in English and communicate confidently with other people. 
+I also speak English with my friends to practice speaking skills and improve my fluency. 
+I believe that speaking English regularly will help me become more confindent and proficient in the language. 
+On the other hand, I want to become a good English speaker and backend developer. 
+So, I practice speaking English regularly to improve my communication skills and become fluent in English. 
+I also practice Python programming everyday to enhance my coding skills and become a better programmer. 
+I believe that consistency develops skills and helps me achieve my goals. 
+I also believe that speaking English regularly and practicing Python programming everyday will help me become a successful software engineer in the future.
+Overall, I speak English regularly and practice Python programming eveyday to improve my skills, achieve my goals, and become a successful career in my future as a software engineer.
+Allah willing, I will continue to speak English regularly and practice Python programming everyday to become a fluent English speaker and a skilled backend developer in the future.
+I hope that my consistent efforts in speaking English and practicing Python programming will lead me to success in my career as a software engineer.
+Thank you for your attention and support in my journey to become a fluent English speaker and a skilled backend developer.
+Thank you for listening to my speech about my daily routine, habits, and goals in learning English and practicing Python programming.
+"
+
+
 
 C. General Truths — সাধারণ সত্য
 
