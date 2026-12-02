@@ -165,10 +165,28 @@ Thank you for listening to my speech about my daily routine, habits, and goals i
 "
 
 
-
 C. General Truths — সাধারণ সত্য
+The earth goes round the sun. 
+The sun rises in the east.
+The sun sets in the west.
+Water boils at 100 degrees Celsius.
+Water freezes at 0 degrees Celsius.
+The human body needs water to survive.
+The human body needs food to survive.
+Birds fly in the sky.
+Bees make honey.
+The moon shines at night.
+The stars twinkle in the sky.
+The cows give milk.
+The rivers flow into the sea.
+The seasons change throughout the year.
+The plants grow towards the sunlight.
 
-D. Permanent Situations — স্থায়ী পরিস্থিতি
+
+
+
+
+D. Permanent Situations — স্থায়ী পরিস্থিতি
 
 E. Likes and Dislikes — পছন্দ ও অপছন্দ
 
