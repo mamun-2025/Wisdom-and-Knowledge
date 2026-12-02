@@ -245,9 +245,45 @@ I prefer spicy to sugar.
 """
 
 # 3. Education & English Learning
+"""
+I study English everday.
+I practice speaking regularly.
+I learn new words everyday.
+I read English books.
+I watch English videos.
+I listen to English podcasts.
+I write new sentences in my notebook.
+I write emails to the software company.
+I revise my grammar lesson.
+I make mistakes sometimes but I don't give up.
+I learn from my mistakes.
+I try to speak English confidently.
+I improve new vocabulary through reading.
+I improve new words everyday.
+I improve my skills everday.
+I use English in my daily life.
+I take notes during lessons.
+I review what I learn.
+I practice what I learn.
+I don't memorize everything blindly.
+I believe regular English practice makes a difference.
+I usually study English in the evening.
+I write down useful expressions.
+I follow a structured learning plan.
+I spend an hour practicing grammar.
+I focus on pronunciation and fluency.
+I sometimes practice speaking English in front of a mirror.
+I use a dictionary to understand new words.
+I take important notes during classes.
+I exercise everyday and rest twice in a week. Such as, wednesday and friday.
 
+"""
 
 # 4. Technology & Programming
+"""
+
+
+"""
 
 
 # 5. Family & Relationships
