@@ -281,7 +281,8 @@ I exercise everyday and rest twice in a week. Such as, wednesday and friday.
 
 # 4. Technology & Programming
 """
-
+I practice programming everyday
+I learn python daily.
 
 """
 
