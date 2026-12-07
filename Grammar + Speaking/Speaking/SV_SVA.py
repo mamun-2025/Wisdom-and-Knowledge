@@ -175,6 +175,31 @@ People communicate.
 
 """
 
+# 1. Morning & Daily Routine (101–120)
+"""
+I yawn.
+I stretch.
+I brush.
+I dress.
+I shave.
+I mediate.
+I pray.
+I hurry.
+I wait.
+I prepare.
+My alarm rings.
+My day begins.
+My body aches.
+My stomach rumbles.
+My eyes hurt.
+My head hurts.
+My energy returns.
+My routine changes.
+Breakfast comes.
+Night falls.
+
+"""
+
 
 
 # Pattern 2: Subject + Verb + Adverbial(SVA)
