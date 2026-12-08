@@ -57,48 +57,88 @@ Rule 2: He / She / It + Verb-s/es
 # 1. Daily Life — দৈনন্দিন জীবন (1–20)
 """
 I wake up.
+= I wake up early in the morning.
 I sleep.
+= I sleep peacefully at night.
 I work.
+= I work at home every day.
 I study.
+= I study English at my desk every morning.
 I eat.
+= I eat breakfast with my family at home.
 I drink.
+= I drink water regularly throughout the day.
 I walk.
+= I walk in the park every evening.
 I run.
+= I run along the road in the morning.
 I exercise.
+= I exercise at home thirty minutes.
 I cry.
+= I cry quitely in my room.
 I laugh.
+= I laugh loudly with my friends.
 I smile.
+= I smile warmly at people.
 I breathe.
+= I breathe slowly during meditation.
 I shower.
+= I shower in the bathroom every morning.
 I cook.
+= I cook rice in the kitchen every afternoon.
 I drive.
+= I drive carefully on busy roads.
 I travel.
+= I travel to different places during holidays.
 I practice.
+= I practice English for an hour everyday.
 I improve.
+= I improve my skills through regular practice.
 
 """
 
 # 2. Family & People — পরিবার ও মানুষ (21–40)
 """
 My father works.
+= My father works in an office everyday.
 My mother cooks.
+= My mother cooks in the kitchen every morning.
 My brother studies.
+= My brother studies at home every evening.
 My sister sings.
+= My sister sings beautifully at home.
 My friend smiles.
+= My friend smiles happily at school.
 My teacher teaches.
+= My teacher teaches in the classroom every day.
 Children play.
+= Children play outside in the afternoon.
 Babies cry.
+= Babies cry loudly at night.
 People talk.
+= People talk quitely in the library.
 Students learn.
+= Students learn together in the classroom.
 Nurses care.
+= Nurses care for patients in hospitals.
+Doctors help.
+= Doctors help patients at the hospital.
 Farmers work.
+Farmers work in the field everyday.
 Drivers drive.
+= Drivers drive carefully on highways.
 Teachers explain.
+= Teachers explain lesson clearly in class.
 Workers build.
+= Workers build houses in the city.
 Guests arrive.
+= Guests arrive at our hous in the evening.
 Neighbors complain.
+= Neighbors complain loudly about the noise.
 Birds sing.
+= Birds sing sweetly in the trees.
 Dogs bark.
+= Dogs bark loudly at strangers.
 
 """
 
@@ -200,41 +240,37 @@ Night falls.
 
 """
 
-
-
-# Pattern 2: Subject + Verb + Adverbial(SVA)
+# 2. Shopping, Money & Market (121–140)
 """
-এই Pattern Speaking-এর জন্য খুব গুরুত্বপূর্ণ। 
-কারণ শুধু কে কী করে (Subject + Verb) বললে অনেক সময় বাক্য অসম্পূর্ণ মনে হয়। 
-কিন্তু কখন (Time), কোথায় (Place), কীভাবে (Manner), কতক্ষণ (Duration) 
-ইত্যাদি যোগ করলে বাক্য আরও Natural ও Informative হয়।
-
-Basic Structure:
-S + V + A
-
-এখানে:
-- S = Subject: কে কাজটি করছে?
-- V = Verb: কী কাজ করছে?
-- A = Adverbial: কখন, কোথায়, কীভাবে, কতক্ষণ বা কতবার কাজটি করছে?
-
-Types of Adverbials
-আমরা প্রধানত ৬ ধরনের Adverbial ব্যবহার করব।
-1. Time:
-I study in the morning. 
-
-2. Place:
-I practice at home.
-
-3. Manner:
-I work carefully.
-
-4. Frequency:
-I exercise daily.
-
-5. Duration:
-I sleep for eight hours.
-
-6. Direction/Destination:
-I walk towards the station.
+I shop.
+I bargain.
+I pay.
+I withdraw.
+I deposit.
+I save.
+I earn.
+Customers arrive.
+Shops open.
+Shops close.
+Prices fluctuate.
+Sales increase.
+Sales decrease.
+Money matters.
+Business succeeds.
+The market operates.
+The shopkeeper counts.
+The customer complains.
+The cashier smiles.
 
 """
+# 3. Transportation & Outside Activities (141–160)
+
+# 4. Workplace & Professional Life (161–180)
+
+# 5. Emotions, Relationships & Social Life (181–200)
+
+
+
+
+
+
