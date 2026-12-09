@@ -235,14 +235,23 @@ I succeed.
 # 5. Nature, Society & Emotions — প্রকৃতি, সমাজ ও অনুভূতি``
 """
 Flowers bloom.
+= Flowers bloom beautifully in spring.
 Trees grow.
+= Trees grow quickly in fertile soil.
 Leaves fall.
+= Leaves fall gently from the trees in autumn.
 Rivers flow.
+= Rivers flow continuously through the countryside.
 Stars shine.
+= Stars shine brightly in the night sky.
 Clouds move.
+= Clouds move slowly across the sky.
 Fish swim.
+= Fish swim freely in the river.
 Horses run.
+= Horses run quickly across the field.
 Time passes.
+= Time passes quickly during happy moment.
 Life changes.
 Prices increase.
 Business grows.

@@ -37,29 +37,3 @@ I sleep for eight hours.
 I walk towards the station.
 
 """
-
-# A. Time Adverbials — কখন? (1–20)
-"""
-I wake up early.
-I practice English everyday.
-I exercise every morning.
-I study at night.
-My father works during the day.
-My mother cooks in the evening.
-I read before bedtime.
-We eat lunch at noon.
-My duty starts at 8 A.M.
-My classes start at 9 AM.
-I relax after work.
-I usually sleep late.
-My friend visits us on Fridays.
-We travel during holydays.
-I call my family every evening.
-The shop opens at 8 AM.
-The train leaves at midnight.
-I work until evening.
-I take a break after lunch.
-My brother studies late at night.
-We meet every weekend.
-
-"""
