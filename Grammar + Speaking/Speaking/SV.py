@@ -54,7 +54,7 @@ Rule 2: He / She / It + Verb-s/es
 """
 
 
-# 1. Daily Life — দৈনন্দিন জীবন (1–20)
+# 1. Daily Life — দৈনন্দিন জীবন 
 """
 I wake up.
 = I wake up early in the morning.
@@ -97,7 +97,7 @@ I improve.
 
 """
 
-# 2. Family & People — পরিবার ও মানুষ (21–40)
+# 2. Family & People — পরিবার ও মানুষ 
 """
 My father works.
 = My father works in an office everyday.
@@ -132,7 +132,7 @@ Teachers explain.
 Workers build.
 = Workers build houses in the city.
 Guests arrive.
-= Guests arrive at our hous in the evening.
+= Guests arrive at our house in the evening.
 Neighbors complain.
 = Neighbors complain loudly about the noise.
 Birds sing.
@@ -142,54 +142,97 @@ Dogs bark.
 
 """
 
-# 3. Home & Everyday Activities — ঘরের কাজ (41–60)
+# 3. Home & Everyday Activities — ঘরের কাজ 
 """
 The phone rings.
-They baby sleeps.
+= The phone rings loudly in my room.
+The baby sleeps.
+= The baby sleeps peacefully in the bedroom. 
 The fan spins.
+= The fan spins slowly in the room.
 The clock ticks.
+= The clock ticks continuously on the wall.
 The door opens.
+= The door opens automatically in the morning.
 The door closes.
+= The door closes quitely at night.
 The water flows.
+= The water flows smoothly through the pipe.
 The sun rises.
+= The sun rises in the east every morning.
 The sun sets.
+= The sun sets in the west every evening.
 The rain falls.
+= The rain falls heavily during the monsoon.
 The wind blows.
+= The wind blows strongly across the fields.
 The light shines.
+= The light shines brightly in the room.
 The internet works.
+= The internet works smoothly in our office.
+The computer crashes.
+= The compueter crashes unexpectedly during work.
+The computer starts.
+= The computer starts automatically after pressing the power button.
 The machine stops.
+= The machine stops suddenly during operation.
 The food smells.
+= The food smells delicious in the kitchen.
 The milk boils.
+= The milk boils quickly on the stove.
 The water freezes.
-The electricity goes.
+= The water freezes quickly in the refregerator.
+The electricity goes off.
+= The eletricity goes off suddenly during stroms.
 
 """
 
-# 4. Work, Study & Technology — কাজ, পড়াশোনা ও প্রযুক্তি (61–80)
+# 4. Work, Study & Technology — কাজ, পড়াশোনা ও প্রযুক্তি 
 """
 I code.
+= I code on my laptop everyday.
 I read.
+= I read books quietly in my room.
 I write.
+= I write notes carefully in my notebooks.
 I listen.
+= I listen to English podcasts on my phone.
 I speak.
+= I speak English confidently with my friends.
 I think.
+= I think deeply about difficult problems.
 I learn.
+= I learn new porgramming concepts through online courses.
 I remember.
+= I remember important lessons through regular revision.
 I forget.
+= I forget new words sometimes during conversations.
 I understand.
+= I understand difficult topics gradually through practice.
 I concentrate.
+= I concentrate deeply on my projects everyday.
 I research.
+= I research technical topics on the internet.
+I develop.
+= I develop web applications with Django.
 I debug.
+= I debug my code carefully in VS Code.
 I test.
+= I test my API endpoints with Postman.
 I create.
+= I create a new Ecommerce website on my laptop.
 I design.
+= I design website layouts in Figma.
 I communicate.
+= I communicate professionally through email.
 I collaborate.
+= I collaborate with developers on Github.
 I succeed.
+= I succeed through consistent effort and patience.
 
 """
 
-# 5. Nature, Society & Emotions — প্রকৃতি, সমাজ ও অনুভূতি (81–100)
+# 5. Nature, Society & Emotions — প্রকৃতি, সমাজ ও অনুভূতি``
 """
 Flowers bloom.
 Trees grow.
