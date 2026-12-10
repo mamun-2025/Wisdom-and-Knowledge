@@ -53,6 +53,51 @@ Rule 2: He / She / It + Verb-s/es
 
 """
 
+# Pattern 2: Subject + Verb + Adverbial(SVA)
+"""
+এই Pattern Speaking-এর জন্য খুব গুরুত্বপূর্ণ। 
+কারণ শুধু কে কী করে (Subject + Verb) বললে অনেক সময় বাক্য অসম্পূর্ণ মনে হয়। 
+কিন্তু কখন (Time), কোথায় (Place), কীভাবে (Manner), কতক্ষণ (Duration) 
+ইত্যাদি যোগ করলে বাক্য আরও Natural ও Informative হয়।
+
+Basic Structure:
+S + V + A
+
+এখানে:
+- S = Subject: কে কাজটি করছে?
+- V = Verb: কী কাজ করছে?
+- A = Adverbial: কখন, কোথায়, কীভাবে, কতক্ষণ বা কতবার কাজটি করছে?
+
+Types of Adverbials
+আমরা প্রধানত ৬ ধরনের Adverbial ব্যবহার করব।
+1. Time:
+I study in the morning. 
+
+2. Place:
+I practice at home.
+
+3. Manner:
+I work carefully.
+
+4. Frequency:
+I exercise daily.
+
+5. Duration:
+I sleep for eight hours.
+
+6. Direction/Destination:
+I walk towards the station.
+
+"""
+
+# Subject + Verb (SV) and Subject + Verb + Adverbial (SVA)
+# I/You/We/They + Verb + Place + Time + Manner
+# He/She/It/My friend + Verb(s/es) + Place + Time + Manner 
+# I/You/We/They + don't + Verb + Place + Time + Manner
+# He/She/It/My friend + doesn't + Verb + Place + Time + Manner
+# Do + I/You/We/They + Verb + Place + Time + Manner + ?
+# Does + he/she/it/my friend + Verb + Place + Time + Manner + ?
+# What/Where/When/How + do/does + Subject + Verb + Place + Time + Manner + ?
 
 # 1. Daily Life — দৈনন্দিন জীবন 
 """
@@ -270,25 +315,64 @@ People communicate.
 # 1. Morning & Daily Routine (101–120)
 """
 I yawn.
+= I yawn sleepy in the morning.
+= I don't yawn sleepy in the morning.
 I stretch.
+= I stretch my body after waking up.
+= I don't stretch my body after waking up.
 I brush.
+= I brush my teeth twice a day.
+= I don't brush my teeth twice a day.
 I dress.
+= I dress neatly before going outside.
+= I don't dress neatly before going outside.
 I shave.
+= I shave carefully in front of the mirror.
+= I don't shave carefully in front of the mirror.
 I mediate.
+= I mediate quitely at home in the morning.
+= I don't mediate quitely at home in the morning.
 I pray.
+= I pray peacefully in the mosque for my family.
+= I don't pray peacefully in the mosque for my family.
 I hurry.
+= I hurry to work when I am late.
+= I don't hurry to work when I am late.
 I wait.
+= I wait patiently at the bus stop.
+= I don't wait patiently at the bus stop.
 I prepare.
+= I prepare carefully for the day ahead.
+= I don't prepare carefully for the day ahead.
 My alarm rings.
+= My alarm rings loudly at six every morning.
+= My alarm doesn't ring loudly at six every morning.
 My day begins.
+= My day begins early in the morning.
+= My day doesn't begin early in the morning.
 My body aches.
+= My body aches badly after a long workout.
 My stomach rumbles.
+= My stomach rumbles loudly when I feel hungry.
+= My stomach doesn't rumble loudly when I feel hungry.
 My eyes hurt.
+= My eyes hurt working on the computer for hours.
+= My eyes doesn't hurt working on the computer for hours.
 My head hurts.
+= My head hurts sometimes a stressfull day.
+= My head doesn't hurt sometimes a stressfull day.
 My energy returns.
+= My energy returns gradually after a short rest.
+= My energy doesn't return gradully after a short rest.
 My routine changes.
+= My routine changes occasionally during busy days.
+= My routine doesn't change occasionally during busy days.
 Breakfast comes.
+= Breakfast comes around eight in the morning.
+= Breakfast doesn't come around eight in the morning.
 Night falls.
+= Night falls quietly over the village.
+= Night doesn't fall quietly over the village.
 
 """
 
@@ -316,6 +400,49 @@ The cashier smiles.
 
 """
 # 3. Transportation & Outside Activities (141–160)
+"""
+I commute to work by bus everyday.
+I don't commute to work by bus everyday.
+we don't commute to work by bus everyday.
+They don't comute to work by bus everyday.
+He doesn't commute to work by bus everyday.
+She doesn't commute to work by bus everyday.
+My friend doesn't commute to work by bus everyday.
+
+I cycle around my neighborhood in the afternoon.
+I don't cycle around my neighborhood in the afternoon.
+We don't cycle around our neighborhood in the afternoon.
+They don't cycle around our neighborhood in the afternoon.
+He doesn't cycle around our neighborhood in the afternoon.
+She doesn't cycle around our neighborhood in the afternoon.
+My friend doesn't cycle around our neighborhood in the afternoon.
+
+I ride to the office on my motorcycle every morning.
+I don't ride to the office on my motorcyle every morning.
+We don't ride to the office on our motorcyle every morning.
+They don't ride to the office on her motorcycle every morning.
+He doesn't ride to the office on her motorcycle every morning.
+She doesn't ride to the office on her motorcycle every morning.
+My friend doesn't ride to the office on her motorcycle every morning.
+
+I board the bus at the main station.
+I don't board the bus at the main station.
+We don't board the bus at the main station.
+They don't board the bus at the main station.
+He doesn't board the bus at the main station.
+She doesn't board the bus at the main station.
+My friend doesn't board the bus at the main station.
+
+I depart from home at seven every morning.
+I don't depart from home at seven every morning.
+We don't depart from home at seven every morning.
+They don't depart from home at seven every morning.
+He doesn't depart from home at seven every morning.
+SHe doesn't deaprt from home at seven every morning.
+My friend doesn't depart from home at seven every morning.
+
+
+"""
 
 # 4. Workplace & Professional Life (161–180)
 
