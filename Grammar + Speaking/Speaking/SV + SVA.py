@@ -379,11 +379,47 @@ Night falls.
 # 2. Shopping, Money & Market (121–140)
 """
 I shop.
+= I shop at the local market every weekend.
+= I don't shop at the local market every weekend.
+= My friend shops at the local market every weekend.
+= My friend doesn't shop at the local market every weekend.
+
 I bargain.
+= I bargain politely with the shopkeepers.
+= I don't bargain politely with the shopkeepers.
+= My friend bargain politely with the shopkeepers.
+= My friend doesn't bargain politely with the shopkeepers.
+
 I pay.
+= I pay for my purchases in cash.
+= I don't pay for my purchases in cash.
+= My friend pays for her purchases in cash.
+= My friend doesn't pay for her purcheses in cash.
+
 I withdraw.
+ = I withdraw money from the ATM when necessary.
+ = I don't withdraw money from the ATM when necessary.
+ = My friend withdraws money from the ATM when necessary.
+ = My friend doesn't withdraw money from the ATM when necessary.
+
 I deposit.
+= I deposit money into my bank account every month.
+= I don't deposit money into my bank account every month.
+= My friend deposits money into her bank account every month.
+= My friend doesn't deposit money into her bank account every month.
+
 I save.
+= I save money regularly for my future.
+= I don't save money regularly for my future.
+= My friend saves money regularly for her future.
+= My friend doesn't save money regularly for her future.
+
+I spend.
+= I spend money carefully on necessary things.
+= I don't spend money carfully on necessary things.
+= My friend spends money carefully on necessary things.
+= My friend doesn't spend money carefully on necessary things.
+
 I earn.
 Customers arrive.
 Shops open.
