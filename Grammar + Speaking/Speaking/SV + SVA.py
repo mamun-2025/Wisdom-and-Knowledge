@@ -495,6 +495,30 @@ My friend doesn't depart from home at seven every morning.
 """
 
 # 4. Workplace & Professional Life (161–180)
+"""
+I manage.
+I organize.
+I plan.
+I decide.
+I lead.
+I negotiate.
+I contribute.
+I respond.
+I report.
+I attend.
+Meetings start.
+Deadlines approach.
+Projects progress.
+Employees cooperate.
+Managers supervise.
+Clients respond.
+Emails arrive.
+Discussions continue.
+Responsibilities increase.
+Performance matters.
+
+
+"""
 
 # 5. Emotions, Relationships & Social Life (181–200)
 
