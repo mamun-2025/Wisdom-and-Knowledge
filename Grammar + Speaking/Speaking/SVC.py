@@ -134,3 +134,148 @@ Rahim is an engineer.	Rahim is confident.
 
 """
 
+# Daily Life & Personal Feelings
+"""
+I'm happy.
+I'm not happy.
+
+I'm tired.
+I'm not tired.
+
+I'm hungry.
+I'm not hungry.
+
+I'm thirsty.
+I'm not thirsty.
+
+I'm sleepy.
+I'm not sleepy.
+
+I'm busy.
+I'm not busy.
+
+I'm free now.
+I'm not free now.
+
+I'm ready.
+I'm not ready.
+
+I'm confused.
+I'm not confused.
+
+I'm excited.
+I'm not excited.
+
+I'm nervous.
+I'm not nervous.
+
+I'm relaxed.
+I'm not relaxed.
+
+I'm worried.
+I'm not worried.
+
+I'm confident.
+I'm not confident.
+
+I'm disappointed.
+I'm not disappointed.
+
+I'm lucky.
+I'm not lucky.
+
+I'm serious.
+I'm not serious.
+
+I'm satisfied.
+I'm not satisfied.
+
+I'm proud of myself.
+I'm not proud of myself.
+
+"""
+
+# Family & Relationships
+"""
+My father is hardworking.
+My father isn't hardworking.
+
+My mother is kind.
+My mother isn't kind.
+
+My brother is intelligent.
+My brother isn't intelligent.
+
+My sister is friendly.
+My sister isn't friendly.
+
+My parents are supportive.
+My parents aren't supportive.
+
+My family is important to me.
+My family isn't important to me.
+
+My friends are helpful.
+My friends aren't helpful.
+
+He is honest.
+He's not honest.
+
+She is polite.
+she's not polite.
+
+They are trustworthy.
+They're not trustworthy.
+
+You are special to me.
+You're not special to me.
+
+He seems angry.
+He doesn't seem angry.
+
+She looks happy.
+She doesn't look happy.
+
+My friend is reliable.
+My friend isn't reliable.
+
+Our relationship is strong.
+Our relationship isn't strong.
+
+"""
+
+# Home & Household
+"""
+
+"""
+
+# Study & Learning
+"""
+
+"""
+
+# Workplace & Career
+"""
+
+"""
+
+# Food, Shopping & Restaurants
+"""
+
+"""
+
+# Weather & Environment
+"""
+
+"""
+
+# Goals, Personality & Life
+"""
+
+"""
+
+# Natural Everyday Expressions
+"""
+
+"""
+
