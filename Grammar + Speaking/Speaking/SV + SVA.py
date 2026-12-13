@@ -298,17 +298,31 @@ Horses run.
 Time passes.
 = Time passes quickly during happy moment.
 Life changes.
+= Life changes unexpectedly over time.
 Prices increase.
+= Prices increase rapidly during inflation.
 Business grows.
+= Business grows steadily without proper planning.
+= Business doesn't grow steadily without proper planning.
 Technology advances.
+= Technology advances rapidly around the world.
+= Technology doesn't advance rapidly around the world.
 Problems arise.
+= Problems arise unexpectedly everday life.
 Opportunities come.
+= Opportunities come unexpetedly in life.
 Dreams matter.
-Happiness matters.
+= Dreams matter deeply in our life.
+Happiness matter.
+= Happiness matter greatly in everyday life.
 Hope remains.
+= Hope remains in difficult situations.
 Everything changes.
+= Everything changes gradully over time.
 Everyone learns.
+= Everyone learns in the same way through experience.
 People communicate.
+= People communicate in different situations everyday life.
 
 """
 
