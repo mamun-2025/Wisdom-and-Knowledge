@@ -521,9 +521,27 @@ Performance matters.
 """
 
 # 5. Emotions, Relationships & Social Life (181–200)
+"""
+
+
+"""
+
+
+# (Subject + Verb + Adverbial) Sentence-এর Interrogative Form (প্রশ্নবোধক বাক্য)
+# Positive Sentence-কে Yes/No Question-এ পরিবর্তন করা হয়েছে। অর্থাৎ এমন প্রশ্ন, যার উত্তর Yes অথবা No দিয়ে শুরু করা যায়।
+"""
+
+
+"""
 
 
 
 
 
+# - WH-Question: What, Where, When, Why, How, How often ইত্যাদি দিয়ে প্রশ্ন।
+# - Positive Answer: সংক্ষিপ্ত, স্বাভাবিক ও বাস্তব জীবনের উত্তর।
+# - Negative Answer: সংক্ষিপ্ত, স্বাভাবিক ও বাস্তব জীবনের উত্তর।
+# - Natural Chunks & Connectors: উত্তরগুলোতে usually, because, but, so, sometimes, every day, in the morning ইত্যাদি ব্যবহার করব।
+"""
 
+"""
