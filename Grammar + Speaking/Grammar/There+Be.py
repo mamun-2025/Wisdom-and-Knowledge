@@ -63,6 +63,39 @@ There is always a solution to every problem.
 
 # 2. There Be(are)
 """
-
+There are many people in the market.
+There are three chairs in my room.
+There are two windows in this room.
+There are some clothes on the bed.
+There are many clothes in the room.
+There are many trees beside the road.
+There are several shops in this area.
+There are two buses at the station.
+There are manay vehicles on the road.
+There are some birds on the roof.
+There are some birds on the tree.
+There are many houses in this village.
+There are many students in the classroom.
+There are many peoples in this park.
+There are many supershops in this area.
+There are ten chapters in this book.
+There are several grammar rules to remember.
+There are many ways to imporve programming skills.
+There are many ways to improve coding skills.
+There are many ways to improve English learning.
+There are many ways to improve pronunciation.
+There are five lessons in this book.
+There are five lessons in this module.
+There are some new words in this lesson.
+There are many benefits of reading books.
+There are many English learning resources online.
+There are many resources to learn programming.
+There are many resources to learn coding.
+There are some difficult questions in the exam.
+There are diffirent ways to solve this problem.
+There are diffirent ways to solve this exercise.
+There are several ways to solve this problem.
+There are manay ways to solve this problem.
+Thare are some ways to solve this problem.
 
 """
